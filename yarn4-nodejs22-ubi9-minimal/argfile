@@ -1,2 +1,2 @@
-IMAGE=registry.access.redhat.com/ubi9/nodejs-22-minimal:latest@sha256:b90855a16ee7e7e94fc9e70d1d83b7be048f2fa5dc273304d1e8dfbc3f2a5e09
+IMAGE=registry.access.redhat.com/ubi9/nodejs-22-minimal:latest@sha256:e47ebaa9642b02a67ef7c5ab996e6fda4313a59b035e5b4b63f7dc1059d2a58f
 YARN_PKG=yarnpkg-cli-dist-4.19.0.tgz
